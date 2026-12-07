@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#EAE3E5" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Habit Heatmap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <input
+        id="project-name"
+        class="project-input"
+        type="text"
+        placeholder="Project name"
+        aria-label="Project name"
+        maxlength="64"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <div class="actions">
+        <button id="btn-svg" class="action-btn" type="button" aria-label="Export SVG">SVG</button>
+        <button id="btn-csv" class="action-btn" type="button" aria-label="Export CSV">CSV</button>
+        <button id="btn-theme" class="action-btn theme-btn" type="button" aria-label="Toggle color theme">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span id="theme-label">Dark</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="board" aria-label="52 by 7 habit heatmap">
+      <div class="heatmap-scroll" id="heatmap-scroll">
+        <div class="heatmap-inner">
+          <div class="months-row" id="months-row" aria-hidden="true"></div>
+          <div class="grid-body">
+            <div class="days-col" aria-hidden="true">
+              <span>M</span>
+              <span></span>
+              <span>W</span>
+              <span></span>
+              <span>F</span>
+              <span></span>
+              <span>S</span>
+            </div>
+            <div class="cells-grid" id="cells-grid" role="grid" aria-label="52 weeks by 7 days"></div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="board-footer">
+        <span class="date-readout" id="date-readout" aria-live="polite"></span>
+        <div class="legend" aria-label="Color scale">
+          <span class="legend-swatch" data-level="0"></span>
+          <span class="legend-swatch" data-level="1"></span>
+          <span class="legend-swatch" data-level="2"></span>
+          <span class="legend-swatch" data-level="3"></span>
+          <span class="legend-swatch" data-level="4"></span>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
