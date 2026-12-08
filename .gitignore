@@ -2,3 +2,5 @@ ref1.jpg
 *:Zone.Identifier
 .DS_Store
 node_modules/
+.wrangler/
+.dev.vars

@@ -25,8 +25,8 @@
         spellcheck="false"
       />
       <div class="actions">
-        <button id="btn-svg" class="action-btn" type="button" aria-label="Export SVG">SVG</button>
-        <button id="btn-csv" class="action-btn" type="button" aria-label="Export CSV">CSV</button>
+        <a id="btn-svg" class="action-btn" href="/heatmap.svg" target="_blank" rel="noopener" aria-label="Open dynamic SVG">SVG</a>
+        <button id="btn-csv" class="action-btn" type="button" aria-label="Download CSV">CSV</button>
         <button id="btn-theme" class="action-btn theme-btn" type="button" aria-label="Toggle color theme">
           <span class="theme-dot" aria-hidden="true"></span>
           <span id="theme-label">Dark</span>
@@ -55,13 +55,7 @@
 
       <footer class="board-footer">
         <span class="date-readout" id="date-readout" aria-live="polite"></span>
-        <div class="legend" aria-label="Color scale">
-          <span class="legend-swatch" data-level="0"></span>
-          <span class="legend-swatch" data-level="1"></span>
-          <span class="legend-swatch" data-level="2"></span>
-          <span class="legend-swatch" data-level="3"></span>
-          <span class="legend-swatch" data-level="4"></span>
-        </div>
+        <span class="sync-note" id="sync-note" aria-live="polite"></span>
       </footer>
     </section>
   </main>
